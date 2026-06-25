@@ -1,0 +1,6 @@
+*.class
+temp-maven/
+maven/
+target/
+*.zip
+*.log
